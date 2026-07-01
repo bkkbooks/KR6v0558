@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6v0558/TX/v1/markers/9
+seq: 9
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR6v0558_TX_009-0317a, ed: TX, 'n': 0317a, source_xml_id: TX01.0001.0317a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0558_TX_009-0317a01, ed: TX, 'n': 0317a01}
+  - {type: 其他, offset: 0, content: 判攝, id: KR6v0558_TX_009-mulu-1, level: '1'}
+  - {type: 其他, offset: 0, content: 佛藏擇法眼圖, id: KR6v0558_TX_009-mulu-2, level: '2'}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a02, ed: TX, 'n': 0317a02}
+  - {type: xml-element, offset: 6, content: '', id: pTX01p0317a0201, name: p, role: open, attrs: {'xml:id': pTX01p0317a0201, style: 'margin-left:4em'}}
+  - {type: xml-element, offset: 6, content: '', id: pTX01p0317a0201_end, name: p, role: close, attrs: {'xml:id': pTX01p0317a0201, style: 'margin-left:4em'}}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a03, ed: TX, 'n': 0317a03}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a04, ed: TX, 'n': 0317a04}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a05, ed: TX, 'n': 0317a05}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a06, ed: TX, 'n': 0317a06}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a07, ed: TX, 'n': 0317a07}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a08, ed: TX, 'n': 0317a08}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a09, ed: TX, 'n': 0317a09}
+  - {type: line-break, offset: 6, content: '', id: KR6v0558_TX_009-0317a10, ed: TX, 'n': 0317a10}
+  - {type: xml-element, offset: 6, content: '', id: pTX01p0317a1001, name: p, role: open, attrs: {'xml:id': pTX01p0317a1001, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: punctuation, offset: 16, content: ，, id: KR6v0558_TX_009-bkkpn1}
+  - {type: punctuation, offset: 20, content: 。, id: KR6v0558_TX_009-bkkpn2}
+  - {type: punctuation, offset: 28, content: ，, id: KR6v0558_TX_009-bkkpn3}
+  - {type: punctuation, offset: 36, content: ，, id: KR6v0558_TX_009-bkkpn4}
+  - {type: line-break, offset: 37, content: '', id: KR6v0558_TX_009-0317a11, ed: TX, 'n': 0317a11}
+  - {type: punctuation, offset: 42, content: 。, id: KR6v0558_TX_009-bkkpn5}
+  - {type: punctuation, offset: 56, content: ，, id: KR6v0558_TX_009-bkkpn6}
+  - {type: punctuation, offset: 68, content: ；, id: KR6v0558_TX_009-bkkpn7}
+  - {type: line-break, offset: 71, content: '', id: KR6v0558_TX_009-0317a12, ed: TX, 'n': 0317a12}
+  - {type: punctuation, offset: 72, content: ，, id: KR6v0558_TX_009-bkkpn8}
+  - {type: punctuation, offset: 78, content: ，, id: KR6v0558_TX_009-bkkpn9}
+  - {type: punctuation, offset: 90, content: 。, id: KR6v0558_TX_009-bkkpn10}
+  - {type: xml-element, offset: 90, content: '', id: pTX01p0317a1001_end, name: p, role: close, attrs: {'xml:id': pTX01p0317a1001, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: xml-element, offset: 90, content: '', id: KR6v0558_TX_009-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': other}}
+  - {type: xml-element, offset: 90, content: '', id: KR6v0558_TX_009-bkkxmlele2, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 97, content: '', id: KR6v0558_TX_009-bkkxmlele3, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 97, content: '', id: KR6v0558_TX_009-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
+  back: []
+hash: sha256:a47bea8ca5bb504985eef4d067eb14af3754d983acb813a9e16e52a56da205e2

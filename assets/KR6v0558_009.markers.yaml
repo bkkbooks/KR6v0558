@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR6v0558/bkk/v1/markers/9
+seq: 9
+markers:
+  front: []
+  body:
+  - {type: 其他, offset: 0, content: 判攝, id: KR6v0558_TX_009-mulu-1, level: '1'}
+  - {type: 其他, offset: 0, content: 佛藏擇法眼圖, id: KR6v0558_TX_009-mulu-2, level: '2'}
+  back: []
+hash: sha256:64ab5f980e0a88c247fe0c074bfd5024aba7347e7c2b3394dbeaca4032c1c05a
