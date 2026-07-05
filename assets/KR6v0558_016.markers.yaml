@@ -191,7 +191,6 @@ markers:
   - {type: page-break, offset: 1059, content: '', id: KR6v0558_TX_016-0370a, ed: TX, 'n': 0370a, source_xml_id: TX01.0001.0370a}
   - {type: line-break, offset: 1059, content: '', id: KR6v0558_TX_016-0370a01, ed: TX, 'n': 0370a01}
   - {type: punctuation, offset: 1060, content: ，, id: KR6v0558_TX_016-bkkpn142}
-  - {type: substitution, offset: 1068, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 1076, content: 。, id: KR6v0558_TX_016-bkkpn143}
   - {type: punctuation, offset: 1087, content: ，, id: KR6v0558_TX_016-bkkpn144}
   - {type: line-break, offset: 1093, content: '', id: KR6v0558_TX_016-0370a02, ed: TX, 'n': 0370a02}
@@ -238,7 +237,6 @@ markers:
   - {type: line-break, offset: 1339, content: '', id: KR6v0558_TX_016-0370a10, ed: TX, 'n': 0370a10}
   - {type: xml-element, offset: 1339, content: '', id: pTX01p0370a1001, name: p, role: open, attrs: {'xml:id': pTX01p0370a1001, style: 'margin-left:0em;text-indent:2em'}}
   - {type: punctuation, offset: 1349, content: ，, id: KR6v0558_TX_016-bkkpn177}
-  - {type: substitution, offset: 1352, original: 辯, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4109}}
   - {type: punctuation, offset: 1353, content: ：, id: KR6v0558_TX_016-bkkpn178}
   - {type: punctuation, offset: 1359, content: ，, id: KR6v0558_TX_016-bkkpn179}
   - {type: punctuation, offset: 1363, content: ，, id: KR6v0558_TX_016-bkkpn180}
@@ -294,4 +292,4 @@ markers:
   - {type: xml-element, offset: 1629, content: '', id: KR6v0558_TX_016-bkkxmlele5, name: note, role: close, attrs: {place: inline}}
   - {type: xml-element, offset: 1629, content: '', id: KR6v0558_TX_016-bkkxmlele6, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:a173030609dcf4eea2f6268b9101d587226ffb58850e3258d6c3be204537d50f
+hash: sha256:3be7cfef9770e9a45b23bea4f353d0c912d72feb1697606cdd81f38191b67d16
