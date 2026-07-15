@@ -5,5 +5,7 @@ markers:
   body:
   - {type: 其他, offset: 0, content: 判攝, id: KR6v0558_TX_009-mulu-1, level: '1'}
   - {type: 其他, offset: 0, content: 佛藏擇法眼圖, id: KR6v0558_TX_009-mulu-2, level: '2'}
+  - {type: substitution, offset: 61, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
+  - {type: substitution, offset: 77, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   back: []
-hash: sha256:64ab5f980e0a88c247fe0c074bfd5024aba7347e7c2b3394dbeaca4032c1c05a
+hash: sha256:ad3f862c0a375a4e6ac9e706fac7c7ba1620996cd792bbe9e09d38b66d773332

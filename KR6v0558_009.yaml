@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 佛藏擇法眼圖依此遍觀佛祖經論義語悉可判解今震旦人學佛雖多遵故蹈常猶不能及無別宗義開建近歐陽漸與梁漱溟二君頗能有言歐陽君能善說大乘不共二諦梁君所言僅齊三論顯說其密指者似在禪宗而未能達見海刊一卷六期
-  hash: sha256:108419c880fe4bec49e01d406899b2f3022acb604c72ea3f42c5b35aee3a75a9
+  text: 佛藏擇法眼圖依此遍觀佛祖經論義語悉可判解今震旦人學佛雖多遵故蹈常猶不能及無別宗義開建近歐陽漸與梁漱溟二君頗能有言歐陽君能善説大乘不共二諦梁君所言僅齊三論顯説其密指者似在禪宗而未能達見海刊一卷六期
+  hash: sha256:c29479f55ad1bc3eaf1d384c24b74f26502424055862b0e37a3df0016560d61c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0558_TX_009-juan-start, juan_n: 009}
 metadata:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/TX/TX01/TX01n0001.xml
     old_id: TX01n0001
-hash: sha256:9cfe334c702525b67c8cc2d0f40be5e3d66e760f909fb93ca7c0301a6af6565e
+hash: sha256:a91f31593dac736f9e22d4557c8e5cb8e4d57daf08909decfe16d0478feea9a5
